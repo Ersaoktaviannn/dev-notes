@@ -1,2 +1,3 @@
-# badge-sandbox
-Temporary sandbox for GitHub Pair Extraordinaire badge
+# Dev Notes
+
+Engineering notes, architecture snippets, and workflow references.
