@@ -1,3 +1,4 @@
-# Pair Extraordinaire
+# Git & Workflow Notes
 
-Co-authored PR test.
+- Keep feature branches focused and small.
+- Use `Co-authored-by` trailers when pairing on changes.
